@@ -249,10 +249,10 @@ const config = {
           { from: "/catalog/cloud/use-async-instead-of-sync", to: "/development/use-async-instead-of-sync" },
 
           // Cloud → Operations: Capacity Management
-          { from: "/catalog/cloud/match-utilization-requirements-of-vm", to: "/operations/capacity-management/rightsize-compute-to-match-utilization" },
-          { from: "/catalog/cloud/match-utilization-requirements-with-pre-configured-server", to: "/operations/capacity-management/rightsize-compute-to-match-utilization" },
-          { from: "/operations/capacity-management/match-utilization-requirements-of-vm", to: "/operations/capacity-management/rightsize-compute-to-match-utilization" },
-          { from: "/operations/capacity-management/match-utilization-requirements-with-pre-configured-server", to: "/operations/capacity-management/rightsize-compute-to-match-utilization" },
+          { from: "/catalog/cloud/match-utilization-requirements-of-vm", to: "/operations/capacity-management/rightsize-compute-and-storage-to-match-utilization" },
+          { from: "/catalog/cloud/match-utilization-requirements-with-pre-configured-server", to: "/operations/capacity-management/rightsize-compute-and-storage-to-match-utilization" },
+          { from: "/operations/capacity-management/match-utilization-requirements-of-vm", to: "/operations/capacity-management/rightsize-compute-and-storage-to-match-utilization" },
+          { from: "/operations/capacity-management/match-utilization-requirements-with-pre-configured-server", to: "/operations/capacity-management/rightsize-compute-and-storage-to-match-utilization" },
           { from: "/catalog/cloud/optimize-avg-cpu-utilization", to: "/operations/capacity-management/match-cpu-capacity-to-average-and-peak-utilization" },
           { from: "/catalog/cloud/optimize-peak-cpu-utilization", to: "/operations/capacity-management/match-cpu-capacity-to-average-and-peak-utilization" },
           { from: "/operations/capacity-management/optimize-avg-cpu-utilization", to: "/operations/capacity-management/match-cpu-capacity-to-average-and-peak-utilization" },
@@ -267,7 +267,9 @@ const config = {
           { from: "/operations/resource-lifecycle/delete-unused-storage-resources", to: "/operations/resource-lifecycle/delete-or-auto-expire-unused-storage" },
           { from: "/operations/resource-lifecycle/set-retention-policy-on-storage-resources", to: "/operations/resource-lifecycle/delete-or-auto-expire-unused-storage" },
           { from: "/catalog/cloud/delete-unused-storage-resources", to: "/operations/resource-lifecycle/delete-or-auto-expire-unused-storage" },
-          { from: "/catalog/cloud/optimise-storage-resource-utilisation", to: "/operations/resource-lifecycle/optimise-storage-resource-utilisation" },
+          { from: "/operations/capacity-management/rightsize-compute-to-match-utilization", to: "/operations/capacity-management/rightsize-compute-and-storage-to-match-utilization" },
+          { from: "/operations/resource-lifecycle/optimise-storage-resource-utilisation", to: "/operations/capacity-management/rightsize-compute-and-storage-to-match-utilization" },
+          { from: "/catalog/cloud/optimise-storage-resource-utilisation", to: "/operations/capacity-management/rightsize-compute-and-storage-to-match-utilization" },
           { from: "/catalog/cloud/remove-unused-assets", to: "/operations/resource-lifecycle/remove-unused-assets" },
           { from: "/catalog/cloud/set-retention-policy-on-storage-resources", to: "/operations/resource-lifecycle/delete-or-auto-expire-unused-storage" },
 

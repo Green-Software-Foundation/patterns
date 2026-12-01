@@ -70,4 +70,4 @@ Energy (`E`) is also lower in principle, as less data is stored and replicated, 
 ## References
 
 - [Hardware Efficiency Principle](https://learn.greensoftware.foundation/practitioner/hardware-efficiency)
-- Related patterns: [Remove unused assets](/operations/resource-lifecycle/remove-unused-assets), [Optimise storage utilization](/operations/resource-lifecycle/optimise-storage-resource-utilisation)
+- Related patterns: [Remove unused assets](/operations/resource-lifecycle/remove-unused-assets), [Rightsize compute and storage to match utilization](/operations/capacity-management/rightsize-compute-and-storage-to-match-utilization)
